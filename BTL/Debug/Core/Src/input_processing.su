@@ -1,0 +1,2 @@
+input_processing.c:21:6:fsm_automatic_run	16	static
+input_processing.c:118:6:updateMode	8	static

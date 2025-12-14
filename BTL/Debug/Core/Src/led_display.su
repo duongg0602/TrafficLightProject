@@ -1,0 +1,7 @@
+led_display.c:23:6:init_counter	4	static
+led_display.c:32:6:normalMode	8	static
+led_display.c:108:6:LedDisplay	8	static
+led_display.c:150:6:LCDforNM	16	static
+led_display.c:161:6:LCDforYellow	16	static
+led_display.c:169:6:LCDforGreen	16	static
+led_display.c:177:6:LCDforRed	16	static
